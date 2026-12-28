@@ -1,0 +1,46 @@
+  559  cd Assignment_4
+  560  clear
+  561  git init
+  562  git remote add origin https://github.com/swaroopkrishna91/git_assignment4.git
+  563  touch master.txt
+  564  git add . && git commit -m "master.txt Added"
+  565  git branch -M master
+  566  git branch
+  567  git checkout public1
+  568  git branch -c public1
+  569  git branch -c public2
+  570  git branch -c private
+  571  git branch
+  572  touch public1.txt && git add . 
+  573  touch public1.txt && git add . && git commit -m "master.txt Added"
+  574  touch public1.txt && git add . && git commit -m "public1.txt Added"
+  575  git reset --soft Head-1
+  576  git reset --soft Head~1
+  577  git status
+  578  git add . && git commit -m "public1.txt Added"
+  579  git status
+  580  git log --oneline
+  581  git switch main
+  582  git switch master
+  583  git merge public1
+  584  git merge public2
+  585  git switch private
+  586  vi master.txt 
+  587  git add . && git commit -m "Master.txt Changed in Private1 Branch"
+  588  git log --oneline --graph
+  589  git log --oneline --graph --all
+  590  git switch public1
+  591  git fetch private
+  592  git merge private
+  593  git switch public2
+  594  git merge private
+  595  git switch master
+  596  git merge private
+  597  git log --oneline --graph --all
+  598  git switch public2
+  599  git log --oneline --graph --all
+  600  cat master.txt 
+  601  git switch private
+  602  git merge master
+  603  git log --oneline --graph --all
+  604  history > commands.txt
